@@ -1,0 +1,14 @@
+C:\Users\serqi\Desktop\Flowchart\Flowchart\bin\Debug\net8.0\Flowchart.exe
+C:\Users\serqi\Desktop\Flowchart\Flowchart\bin\Debug\net8.0\Flowchart.deps.json
+C:\Users\serqi\Desktop\Flowchart\Flowchart\bin\Debug\net8.0\Flowchart.runtimeconfig.json
+C:\Users\serqi\Desktop\Flowchart\Flowchart\bin\Debug\net8.0\Flowchart.dll
+C:\Users\serqi\Desktop\Flowchart\Flowchart\bin\Debug\net8.0\Flowchart.pdb
+C:\Users\serqi\Desktop\Flowchart\Flowchart\obj\Debug\net8.0\Flowchart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\serqi\Desktop\Flowchart\Flowchart\obj\Debug\net8.0\Flowchart.AssemblyInfoInputs.cache
+C:\Users\serqi\Desktop\Flowchart\Flowchart\obj\Debug\net8.0\Flowchart.AssemblyInfo.cs
+C:\Users\serqi\Desktop\Flowchart\Flowchart\obj\Debug\net8.0\Flowchart.csproj.CoreCompileInputs.cache
+C:\Users\serqi\Desktop\Flowchart\Flowchart\obj\Debug\net8.0\Flowchart.dll
+C:\Users\serqi\Desktop\Flowchart\Flowchart\obj\Debug\net8.0\refint\Flowchart.dll
+C:\Users\serqi\Desktop\Flowchart\Flowchart\obj\Debug\net8.0\Flowchart.pdb
+C:\Users\serqi\Desktop\Flowchart\Flowchart\obj\Debug\net8.0\Flowchart.genruntimeconfig.cache
+C:\Users\serqi\Desktop\Flowchart\Flowchart\obj\Debug\net8.0\ref\Flowchart.dll
